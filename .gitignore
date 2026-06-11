@@ -1,0 +1,16 @@
+    venv/
+__pycache__/
+*.pyc
+
+.env
+
+.streamlit/
+
+.idea/
+.vscode/
+
+*.db
+
+alembic.ini
+
+.env.local
